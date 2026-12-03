@@ -1,0 +1,21 @@
+{
+  "name": "pauta-rr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pauta RR — demonstração de lançamento de notas e fechamento escolar (dados fictícios). Atalhos para os projetos frontend/ e backend/.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20.19.0 <25"
+  },
+  "scripts": {
+    "setup": "npm ci --prefix backend && npm ci --prefix frontend",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend && npm run build --prefix backend",
+    "start": "npm start --prefix backend",
+    "typecheck": "npm run typecheck --prefix backend && npm run typecheck --prefix frontend",
+    "test": "npm test --prefix backend && npm test --prefix frontend",
+    "test:e2e": "npm run test:e2e --prefix frontend",
+    "verify": "npm run typecheck && npm test && npm run build && npm run test:e2e"
+  }
+}

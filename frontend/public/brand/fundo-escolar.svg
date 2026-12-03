@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" aria-hidden="true">
+  <!-- Padrão original e discreto (ilustrações escolares) para o fundo azul da entrada e do material de compartilhamento. -->
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- livro aberto -->
+    <path d="M28 64c11-6 22-6 33 0v38c-11-6-22-6-33 0z"/>
+    <path d="M61 64c11-6 22-6 33 0v38c-11-6-22-6-33 0z"/>
+    <!-- lápis -->
+    <g transform="translate(236 22) rotate(38)">
+      <rect x="0" y="0" width="14" height="64" rx="2"/>
+      <path d="M0 64l7 15 7-15"/>
+      <path d="M0 11h14"/>
+    </g>
+    <!-- capelo -->
+    <path d="M126 150l30-14 30 14-30 14z"/>
+    <path d="M140 157v13c10 6 22 6 32 0v-13"/>
+    <path d="M186 150v17"/>
+    <!-- pauta com conferência (eco do símbolo) -->
+    <path d="M228 196h56"/>
+    <path d="M228 208h50"/>
+    <path d="M228 220h40"/>
+    <path d="M228 232h22l7 7 16-24"/>
+    <!-- régua -->
+    <rect x="34" y="218" width="96" height="20" rx="3"/>
+    <path d="M46 218v8M58 218v12M70 218v8M82 218v12M94 218v8M106 218v12M118 218v8"/>
+    <!-- engrenagem simples -->
+    <circle cx="300" cy="96" r="13"/>
+    <circle cx="300" cy="96" r="4"/>
+    <path d="M300 75v6M300 111v6M279 96h6M315 96h6M285 81l4 4M311 107l4 4M285 111l4-4M311 85l4-4"/>
+    <!-- lâmpada -->
+    <path d="M300 286a18 18 0 1 0-24 0c3 3 4 6 4 10h16c0-4 1-7 4-10z"/>
+    <path d="M281 304h14M283 311h10"/>
+    <!-- circuito -->
+    <path d="M40 300h28v-18h30v18h24"/>
+    <circle cx="40" cy="300" r="4"/>
+    <circle cx="122" cy="300" r="4"/>
+    <!-- brilhos -->
+    <path d="M182 46v20M172 56h20"/>
+    <path d="M196 300v14M189 307h14"/>
+    <path d="M20 160v12M14 166h12"/>
+  </g>
+</svg>

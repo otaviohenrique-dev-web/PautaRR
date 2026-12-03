@@ -1,0 +1,5 @@
+# Demonstração: as páginas enviam "noindex" (meta robots e cabeçalho X-Robots-Tag).
+# O rastreamento fica liberado para que buscadores vejam o noindex e para que
+# redes sociais consigam ler a imagem de compartilhamento (/og-image.png).
+User-agent: *
+Allow: /

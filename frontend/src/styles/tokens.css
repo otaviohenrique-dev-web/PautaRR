@@ -1,0 +1,123 @@
+/*
+ * Pauta RR — tokens de design.
+ * Paleta inspirada na Rezende Rammel (azul, amarelo da chama), com contraste
+ * verificado em test/contrast.test.ts (WCAG AA: 4,5:1 texto, 3:1 contornos).
+ * O tema é aplicado em <html data-theme="light|dark"> (ver public/theme-init.js).
+ */
+:root {
+  color-scheme: light;
+
+  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Atkinson Hyperlegible Next', system-ui, -apple-system, 'Segoe UI', Roboto, Arial,
+    sans-serif;
+
+  /* Marca (fixas) */
+  --brand-navy: #08366d;
+  --brand-blue: #1556c7;
+  --brand-gold: #ffc83d;
+  --brand-gold-strong: #d99a00;
+
+  /* Superfícies e texto */
+  --bg: #f5f8fc;
+  --surface: #ffffff;
+  --surface-2: #eef3fa;
+  --surface-3: #e2eaf5;
+  --text: #14263d;
+  --text-muted: #48596f;
+  --border: #d3ddea;
+  --border-strong: #6b7f99;
+
+  /* Ação */
+  --primary: #1556c7;
+  --primary-hover: #0e449f;
+  --primary-active: #0b3780;
+  --on-primary: #ffffff;
+  --primary-soft: #e6eefc;
+  --link: #1450b8;
+  --focus: #1556c7;
+
+  /* Cabeçalho */
+  --header-bg: #08366d;
+  --header-bg-2: #0a2f5c;
+  --header-text: #ffffff;
+  --header-muted: #d3e0f3;
+  --header-focus: #ffc83d;
+
+  /* Destaque dourado (sempre com texto escuro) */
+  --accent: #ffc83d;
+  --accent-hover: #ffd466;
+  --on-accent: #14263d;
+
+  /* Estados */
+  --danger: #b42318;
+  --danger-hover: #912018;
+  --on-danger: #ffffff;
+  --danger-soft: #fdebe9;
+  --warning-text: #774300;
+  --warning-soft: #fff3d6;
+  --warning-border: #a86a00;
+  --success: #12693a;
+  --success-soft: #e5f4ea;
+  --info-text: #0d3f94;
+  --info-soft: #e8f0fd;
+  --pending-text: #48596f;
+  --pending-soft: #f0f3f7;
+  --disabled-bg: #e6ebf2;
+  --disabled-text: #56667c;
+
+  --shadow-sm: 0 1px 2px rgb(8 54 109 / 0.08);
+  --shadow-md: 0 6px 20px rgb(8 54 109 / 0.1);
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --header-h: 64px;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b1628;
+  --surface: #14243b;
+  --surface-2: #1a2d49;
+  --surface-3: #22395a;
+  --text: #f1f5fc;
+  --text-muted: #b3c1d6;
+  --border: #2c4466;
+  --border-strong: #8196b4;
+
+  --primary: #8db8ff;
+  --primary-hover: #a8c9ff;
+  --primary-active: #c3daff;
+  --on-primary: #0b1628;
+  --primary-soft: #1c3459;
+  --link: #9ec3ff;
+  --focus: #9ec3ff;
+
+  --header-bg: #0e2240;
+  --header-bg-2: #0a1a33;
+  --header-text: #f1f5fc;
+  --header-muted: #c3d2e8;
+  --header-focus: #ffc83d;
+
+  --accent: #ffc83d;
+  --accent-hover: #ffd466;
+  --on-accent: #14263d;
+
+  --danger: #ff9b91;
+  --danger-hover: #ffb6ae;
+  --on-danger: #0b1628;
+  --danger-soft: #3b1c22;
+  --warning-text: #ffd27a;
+  --warning-soft: #3a2a0a;
+  --warning-border: #d9a12a;
+  --success: #7fdca4;
+  --success-soft: #12342a;
+  --info-text: #cfe1ff;
+  --info-soft: #1c3459;
+  --pending-text: #b3c1d6;
+  --pending-soft: #1a2d49;
+  --disabled-bg: #1e3150;
+  --disabled-text: #9aaac2;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.35);
+  --shadow-md: 0 8px 24px rgb(0 0 0 / 0.4);
+}

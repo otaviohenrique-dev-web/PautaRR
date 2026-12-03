@@ -1,0 +1,23 @@
+# Dependências e builds (gerados por "npm run setup" e "npm run build")
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Resultados de testes de ponta a ponta (Playwright)
+frontend/test-results/
+frontend/playwright-report/
+frontend/blob-report/
+frontend/playwright/.cache/
+
+# Variáveis de ambiente locais: nunca versione segredos
+.env
+.env.*
+!.env.example
+
+# Registros e arquivos do sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

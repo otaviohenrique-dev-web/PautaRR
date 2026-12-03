@@ -1,0 +1,214 @@
+/*
+ * Impressão A4. Toda página impressa leva "DEMONSTRAÇÃO — SEM VALIDADE ESCOLAR":
+ * no topo da margem (caixas de margem do @page) e em marca-d'água fixa, que o
+ * navegador repete em cada folha. Fundo branco, navegação escondida.
+ */
+@page {
+  size: A4 portrait;
+  margin: 16mm 14mm 18mm;
+
+  @top-center {
+    content: 'DEMONSTRAÇÃO — SEM VALIDADE ESCOLAR';
+    color: #b42318;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  @bottom-left {
+    content: 'Pauta RR · dados fictícios · não é documento oficial';
+    color: #48596f;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+  }
+
+  @bottom-right {
+    content: 'Página ' counter(page) ' de ' counter(pages);
+    color: #48596f;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+  }
+}
+
+@media print {
+  :root,
+  :root[data-theme='dark'] {
+    color-scheme: light;
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f2f5f9;
+    --surface-3: #e2eaf5;
+    --text: #000000;
+    --text-muted: #333f4f;
+    --border: #b8c6d9;
+    --border-strong: #6b7f99;
+    --primary: #1556c7;
+    --primary-soft: #e6eefc;
+    --link: #000000;
+    --info-soft: #e8f0fd;
+    --info-text: #0d3f94;
+    --warning-text: #5c3400;
+    --warning-soft: #fff3d6;
+    --warning-border: #a86a00;
+    --danger: #b42318;
+    --danger-soft: #fdebe9;
+    --success: #12693a;
+    --success-soft: #e5f4ea;
+    --pending-text: #333f4f;
+    --pending-soft: #f0f3f7;
+    --shadow-sm: none;
+    --shadow-md: none;
+  }
+
+  html,
+  body,
+  .app,
+  .app--report {
+    background: #ffffff !important;
+    color: #000000;
+  }
+
+  body {
+    font-size: 10.5pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print,
+  .skip-link,
+  .app-header,
+  .main-nav,
+  .app-footer,
+  .session-banner,
+  dialog {
+    display: none !important;
+  }
+
+  .app {
+    display: block;
+    min-height: 0;
+    padding: 0 !important;
+  }
+
+  .container,
+  .app-main {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .card,
+  .table-wrap,
+  .next-action,
+  .grade-table-wrap {
+    box-shadow: none;
+  }
+
+  .table-wrap,
+  .table-scroll {
+    overflow: visible;
+  }
+
+  /* Folha do relatório ocupa a largura útil do A4; nenhuma coluna é cortada. */
+  .report {
+    max-width: none;
+  }
+
+  .report-sheet {
+    position: static;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .report-table {
+    width: 100%;
+    min-width: 0;
+    font-size: 9.5pt;
+  }
+
+  .report-table th,
+  .report-table td {
+    padding: 3pt 4pt;
+    overflow-wrap: anywhere;
+  }
+
+  .report-table .num {
+    overflow-wrap: normal;
+  }
+
+  /* Cabeçalhos longos ("Programação Web") quebram; o nome do aluno fica numa linha só. */
+  .report-table thead th.num {
+    white-space: normal;
+  }
+
+  .report-table tbody th {
+    white-space: nowrap;
+    overflow-wrap: normal;
+  }
+
+  .report-head__brand strong {
+    font-size: 13pt;
+  }
+
+  .report-title {
+    font-size: 15pt;
+  }
+
+  .report-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .report-stats dd {
+    font-size: 12pt;
+  }
+
+  .report-head__school {
+    text-align: right;
+  }
+
+  .print-watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 0;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    color: rgb(0 0 0 / 0.07);
+    font-size: 34pt;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr,
+  li,
+  .report-stats div,
+  .criteria,
+  .notice,
+  .card {
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  caption {
+    break-after: avoid;
+  }
+
+  .criteria {
+    background: #ffffff;
+  }
+}

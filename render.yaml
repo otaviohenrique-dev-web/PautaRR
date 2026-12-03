@@ -1,0 +1,35 @@
+# Blueprint do Render — https://render.com/docs/blueprint-spec
+#
+# Um único Web Service gratuito, com uma instância: o Express serve a API
+# (/api), a verificação de saúde (/health) e o build do frontend na mesma
+# origem. Não usa banco de dados nem disco persistente: cada visitante
+# recebe uma cópia dos dados fictícios em memória.
+#
+# Plano gratuito: o serviço "dorme" após 15 minutos sem acesso e o primeiro
+# acesso seguinte pode levar cerca de um minuto. Abra a aplicação antes da
+# reunião. Instâncias gratuitas não são para produção (https://render.com/docs/free).
+services:
+  - type: web
+    name: pauta-rr-demo
+    runtime: node
+    plan: free
+    region: virginia
+    numInstances: 1
+    # NODE_ENV=production também vale no build; --include=dev garante as
+    # ferramentas de compilação (TypeScript, Vite), que são devDependencies.
+    buildCommand: npm ci --prefix frontend --include=dev && npm run build --prefix frontend && npm ci --prefix backend --include=dev && npm run build --prefix backend
+    startCommand: npm start --prefix backend
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DEMO_MODE
+        value: "true"
+      # Segredo de sessão gerado pelo Render (só existe no servidor).
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: LOG_REQUESTS
+        value: "true"
+      # PUBLIC_ORIGIN não é necessário: o servidor usa RENDER_EXTERNAL_URL,
+      # definida pelo Render. Defina-o no painel apenas se usar domínio próprio.

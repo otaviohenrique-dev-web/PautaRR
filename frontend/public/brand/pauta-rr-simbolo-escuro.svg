@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="titulo">
+  <title id="titulo">Pauta RR — símbolo (para fundo azul ou escuro)</title>
+  <!-- Mesma geometria da versão clara; cores ajustadas para fundos #08366D, #0B1628 e afins. -->
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 15H42" stroke="#FFFFFF"/>
+    <path d="M12 25H40" stroke="#FFFFFF"/>
+    <path d="M12 35H34" stroke="#FFFFFF"/>
+    <path d="M12 45H28L35 52L51 28" stroke="#9CC2FF"/>
+  </g>
+  <path d="M54.5 7.5C57.2 10.8 59 13.9 59 16.9A4.5 4.5 0 0 1 50 16.9C50 13.9 51.8 10.8 54.5 7.5Z" fill="#FFC83D"/>
+</svg>

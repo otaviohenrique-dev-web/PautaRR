@@ -1,0 +1,7 @@
+{
+  "name": "pauta-rr-shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pauta RR — regras de cálculo e contrato da API (módulo puro, sem dependências). Importado por backend/ e frontend/.",
+  "type": "module"
+}

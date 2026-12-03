@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Pauta RR</title>
+  <!-- Versão simplificada para 16–32 px: duas linhas da pauta, a linha com conferência e a chama.
+       Traços de 4 unidades centrados em linhas pares: ficam nítidos em 16 px e 32 px. -->
+  <rect width="32" height="32" rx="7" fill="#08366D"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 8H19" stroke="#FFFFFF"/>
+    <path d="M8 16H16" stroke="#FFFFFF"/>
+    <path d="M8 24H13L16.5 27.5L23.5 16.5" stroke="#9CC2FF"/>
+  </g>
+  <path d="M26 2.6C27.8 4.8 29 6.9 29 8.9A3 3 0 0 1 23 8.9C23 6.9 24.2 4.8 26 2.6Z" fill="#FFC83D"/>
+</svg>
